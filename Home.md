@@ -1,7 +1,7 @@
-##Seção de bugs conhecidos
+## Seção de bugs conhecidos
 
 [bug 1]()
 
-##Seção de funcionalidades
+## Seção de funcionalidades
 
 [Funcionalidade 1]()
