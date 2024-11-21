@@ -1,4 +1,7 @@
-#seção de bugs conhecidos
+##Seção de bugs conhecidos
 
-bug 1
-bug 2 
+[bug 1]()
+
+##Seção de funcionalidades
+
+[Funcionalidade 1]()
